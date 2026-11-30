@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+.venv/
+.env
+.env.*
+!.env.example
+.env.deploy
+.env.staging
+report.xml
+.DS_Store
+*.log
